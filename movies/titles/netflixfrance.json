@@ -2,105 +2,52 @@
   "movies": [
     {
       "adult": false,
-      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
+      "backdrop_path": "/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "belongs_to_collection": {
+        "id": 1458846,
+        "name": "Once Upon a Time in... Hollywood Collection",
+        "poster_path": "/ifmCtmyNsyMiQtM6d3JWdJtq4vQ.jpg",
+        "backdrop_path": "/5t6J9C1nRESZtk6Ovs6OUDYHVV.jpg"
+      },
+      "budget": 200000000,
       "genres": [
         {
-          "id": 9648,
-          "name": "Mystery"
-        },
-        {
-          "id": 53,
-          "name": "Thriller"
+          "id": 35,
+          "name": "Comedy"
         },
         {
           "id": 80,
           "name": "Crime"
         }
       ],
-      "homepage": "https://www.netflix.com/title/82061938",
-      "id": 1623160,
-      "imdb_id": "tt38973703",
-      "origin_country": [
-        "ES"
-      ],
-      "original_language": "es",
-      "original_title": "En nombre de otro",
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "popularity": 120.7627,
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "production_companies": [
-        {
-          "id": 238677,
-          "logo_path": null,
-          "name": "Juanita Films",
-          "origin_country": "ES"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "ES",
-          "name": "Spain"
-        }
-      ],
-      "release_date": "2026-12-11",
-      "revenue": 0,
-      "runtime": 126,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "Spanish",
-          "iso_639_1": "es",
-          "name": "Español"
-        },
-        {
-          "english_name": "Bulgarian",
-          "iso_639_1": "bg",
-          "name": "Български"
-        }
-      ],
-      "status": "Released",
-      "tagline": "",
-      "title": "Proxies",
-      "video": false,
-      "vote_average": 7.774,
-      "vote_count": 451,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/rjZyftXMGmrMMxvbULQpacqhkSi.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
-      "genres": [
-        {
-          "id": 35,
-          "name": "Comedy"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/81481306",
-      "id": 1515392,
-      "imdb_id": "tt37593192",
+      "homepage": "https://www.cliffboothfilm.com",
+      "id": 1457866,
+      "imdb_id": "tt36408401",
       "origin_country": [
         "US"
       ],
       "original_language": "en",
-      "original_title": "Bad Day",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "popularity": 43.6707,
-      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "popularity": 232.0608,
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
       "production_companies": [
-        {
-          "id": 228007,
-          "logo_path": null,
-          "name": "Good One",
-          "origin_country": "US"
-        },
         {
           "id": 178464,
           "logo_path": "/tyHnxjQJLH6h4iDQKhN5iqebWmX.png",
           "name": "Netflix",
+          "origin_country": "US"
+        },
+        {
+          "id": 81,
+          "logo_path": "/8wOfUhA7vwU2gbPjQy7Vv3EiF0o.png",
+          "name": "Plan B Entertainment",
+          "origin_country": "US"
+        },
+        {
+          "id": 5,
+          "logo_path": "/71BqEFAF4V3qjjMPCpLuyJFB9A.png",
+          "name": "Columbia Pictures",
           "origin_country": "US"
         }
       ],
@@ -110,9 +57,9 @@
           "name": "United States"
         }
       ],
-      "release_date": "2026-12-11",
+      "release_date": "2026-11-24",
       "revenue": 0,
-      "runtime": 103,
+      "runtime": 143,
       "softcore": false,
       "spoken_languages": [
         {
@@ -121,17 +68,17 @@
           "name": "English"
         },
         {
-          "english_name": "Ukrainian",
-          "iso_639_1": "uk",
-          "name": "українська"
+          "english_name": "Tagalog",
+          "iso_639_1": "tl",
+          "name": ""
         }
       ],
       "status": "Released",
-      "tagline": "Cameron Diaz is having a very Bad Day.",
-      "title": "Bad Day",
+      "tagline": "Penniless, pitiless... principled.",
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "video": false,
-      "vote_average": 6.343,
-      "vote_count": 305,
+      "vote_average": 7.3,
+      "vote_count": 507,
       "media_type": "movie"
     },
     {
@@ -154,7 +101,7 @@
       "original_language": "en",
       "original_title": "Give Me Some Sugah",
       "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "popularity": 48.4266,
+      "popularity": 49.2081,
       "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
       "production_companies": [
         {
@@ -190,8 +137,350 @@
       "tagline": "Based on the inspiring true story.",
       "title": "Give Me Some Sugah",
       "video": false,
-      "vote_average": 7.6,
-      "vote_count": 103,
+      "vote_average": 7.656,
+      "vote_count": 106,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "belongs_to_collection": null,
+      "budget": 0,
+      "genres": [
+        {
+          "id": 9648,
+          "name": "Mystery"
+        },
+        {
+          "id": 53,
+          "name": "Thriller"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/82061938",
+      "id": 1623160,
+      "imdb_id": "tt38973703",
+      "origin_country": [
+        "ES"
+      ],
+      "original_language": "es",
+      "original_title": "En nombre de otro",
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "popularity": 144.2538,
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "production_companies": [
+        {
+          "id": 238677,
+          "logo_path": null,
+          "name": "Juanita Films",
+          "origin_country": "ES"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "ES",
+          "name": "Spain"
+        }
+      ],
+      "release_date": "2026-12-11",
+      "revenue": 0,
+      "runtime": 126,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "Spanish",
+          "iso_639_1": "es",
+          "name": "Español"
+        },
+        {
+          "english_name": "Bulgarian",
+          "iso_639_1": "bg",
+          "name": "Български"
+        }
+      ],
+      "status": "Released",
+      "tagline": "",
+      "title": "Proxies",
+      "video": false,
+      "vote_average": 7.78,
+      "vote_count": 474,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/wVyHzMadmXs5FsQWnRjg3oGTIjY.jpg",
+      "belongs_to_collection": {
+        "id": 2396,
+        "name": "Asterix & Obelix (Live Action) Collection",
+        "poster_path": "/AlUO83mpTu9OBOnEiwVgZJoeVvs.jpg",
+        "backdrop_path": "/qDuW7l81vwgFAtjISG6Y0m1Pv48.jpg"
+      },
+      "budget": 61000000,
+      "genres": [
+        {
+          "id": 10751,
+          "name": "Family"
+        },
+        {
+          "id": 12,
+          "name": "Adventure"
+        },
+        {
+          "id": 35,
+          "name": "Comedy"
+        }
+      ],
+      "homepage": "",
+      "id": 99770,
+      "imdb_id": "tt1597522",
+      "origin_country": [
+        "HU",
+        "IE",
+        "ES",
+        "IT",
+        "CA",
+        "FR"
+      ],
+      "original_language": "fr",
+      "original_title": "Astérix & Obélix : Au service de Sa Majesté",
+      "overview": "Asterix crosses the channel to help second-cousin Anticlimax face down Julius Caesar and invading Romans.",
+      "popularity": 3.2863,
+      "poster_path": "/rbdGCkvLPxuSvfVwHDK4PmOqmIm.jpg",
+      "production_companies": [
+        {
+          "id": 2927,
+          "logo_path": null,
+          "name": "Fidélité Films",
+          "origin_country": "FR"
+        },
+        {
+          "id": 13170,
+          "logo_path": null,
+          "name": "Cinetotal",
+          "origin_country": ""
+        },
+        {
+          "id": 779,
+          "logo_path": "/KFFOFoztyjV5epvnW5GerPbcvx.png",
+          "name": "Lucky Red",
+          "origin_country": "IT"
+        },
+        {
+          "id": 10031,
+          "logo_path": "/cUOviFxM9l3dYuNeg89giHUaqkd.png",
+          "name": "Morena Films",
+          "origin_country": "ES"
+        },
+        {
+          "id": 32328,
+          "logo_path": null,
+          "name": "Saint Sébastien Froissart",
+          "origin_country": ""
+        },
+        {
+          "id": 83,
+          "logo_path": "/9OQ0rm55xtlgX7KcAKMUePJSrQc.png",
+          "name": "France 2 Cinéma",
+          "origin_country": "FR"
+        },
+        {
+          "id": 591,
+          "logo_path": "/q5I5RDwMEiqoNmfaJgd2LraEOJY.png",
+          "name": "France 3 Cinéma",
+          "origin_country": "FR"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "FR",
+          "name": "France"
+        },
+        {
+          "iso_3166_1": "HU",
+          "name": "Hungary"
+        },
+        {
+          "iso_3166_1": "IT",
+          "name": "Italy"
+        },
+        {
+          "iso_3166_1": "ES",
+          "name": "Spain"
+        }
+      ],
+      "release_date": "2012-10-17",
+      "revenue": 61319383,
+      "runtime": 110,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "French",
+          "iso_639_1": "fr",
+          "name": "français"
+        }
+      ],
+      "status": "Released",
+      "tagline": "",
+      "title": "Asterix & Obelix: God Save Britannia",
+      "video": false,
+      "vote_average": 5.119,
+      "vote_count": 1461,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "belongs_to_collection": {
+        "id": 726871,
+        "name": "Dune Collection",
+        "poster_path": "/lxIGYkpvYjLtYtZH684AQft0FhD.jpg",
+        "backdrop_path": "/ygVSGv86R0BTOKJIb8RQ1sFxs4q.jpg"
+      },
+      "budget": 165000000,
+      "genres": [
+        {
+          "id": 878,
+          "name": "Science Fiction"
+        },
+        {
+          "id": 12,
+          "name": "Adventure"
+        }
+      ],
+      "homepage": "https://www.warnerbros.com/movies/dune",
+      "id": 438631,
+      "imdb_id": "tt1160419",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Dune",
+      "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "popularity": 112.8489,
+      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "production_companies": [
+        {
+          "id": 923,
+          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+          "name": "Legendary Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "release_date": "2021-09-15",
+      "revenue": 422587209,
+      "runtime": 155,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "It begins.",
+      "title": "Dune",
+      "video": false,
+      "vote_average": 7.788,
+      "vote_count": 16541,
+      "media_type": "movie"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
+      "belongs_to_collection": null,
+      "budget": 150000000,
+      "genres": [
+        {
+          "id": 16,
+          "name": "Animation"
+        },
+        {
+          "id": 878,
+          "name": "Science Fiction"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        },
+        {
+          "id": 9648,
+          "name": "Mystery"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/81756797",
+      "id": 940009,
+      "imdb_id": "tt18270542",
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_title": "Ray Gunn",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "popularity": 129.195,
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "production_companies": [
+        {
+          "id": 115416,
+          "logo_path": "/xXacUDRuwn3UmlAQSDOORxoDqll.png",
+          "name": "Skydance Animation",
+          "origin_country": "US"
+        },
+        {
+          "id": 179998,
+          "logo_path": "/xXacUDRuwn3UmlAQSDOORxoDqll.png",
+          "name": "Skydance Animation East",
+          "origin_country": "US"
+        },
+        {
+          "id": 179999,
+          "logo_path": "/xXacUDRuwn3UmlAQSDOORxoDqll.png",
+          "name": "Skydance Animation",
+          "origin_country": "ES"
+        },
+        {
+          "id": 59778,
+          "logo_path": null,
+          "name": "A113 Productions",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        },
+        {
+          "iso_3166_1": "ES",
+          "name": "Spain"
+        }
+      ],
+      "release_date": "2026-12-02",
+      "revenue": 0,
+      "runtime": 120,
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Everyone's a suspect.",
+      "title": "Ray Gunn",
+      "video": false,
+      "vote_average": 7.86,
+      "vote_count": 534,
       "media_type": "movie"
     },
     {
@@ -221,7 +510,7 @@
       "original_language": "fr",
       "original_title": "Les Blagues de Toto",
       "overview": "Back-to-school! For troublemaker Toto, it’s the best playground for fooling around. When a sculpture collapses during the opening of a museum, Toto is immediately blamed.  To prove his innocence, Toto has no other option but making a pact with Igor, the school nerd. In exchange for his help, Toto will help Igor being cool.  The unlikely duo turns into little detectives. A fun and exciting adventure begins…",
-      "popularity": 0.9619,
+      "popularity": 0.9718,
       "poster_path": "/1saY5VbcR0APaSFex4Yegh2yRKC.jpg",
       "production_companies": [
         {
@@ -270,63 +559,78 @@
       "tagline": "",
       "title": "Les Blagues de Toto",
       "video": false,
-      "vote_average": 4.865,
-      "vote_count": 63,
+      "vote_average": 4.867,
+      "vote_count": 64,
       "media_type": "movie"
     },
     {
       "adult": false,
-      "backdrop_path": "/fiMhHTj1BcYBdM15hRLbSNg3hBs.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
+      "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "belongs_to_collection": {
+        "id": 1738568,
+        "name": "How the Grinch Stole Christmas Collection",
+        "poster_path": "/hxfQjxIkDUtIoY3Qlt1yEpflSMM.jpg",
+        "backdrop_path": null
+      },
+      "budget": 123000000,
       "genres": [
         {
-          "id": 53,
-          "name": "Thriller"
+          "id": 10751,
+          "name": "Family"
         },
         {
-          "id": 12,
-          "name": "Adventure"
+          "id": 35,
+          "name": "Comedy"
+        },
+        {
+          "id": 14,
+          "name": "Fantasy"
         }
       ],
-      "homepage": "https://www.free-wind.de/",
-      "id": 1481529,
-      "imdb_id": "tt37957361",
+      "homepage": "https://www.universalpicturesathome.com/movies/dr-seuss-how-the-grinch-stole-christmas",
+      "id": 8871,
+      "imdb_id": "tt0170016",
       "origin_country": [
-        "DE"
+        "US"
       ],
       "original_language": "en",
-      "original_title": "Frostbite",
-      "overview": "A \"controlled” avalanche blast goes terribly wrong, and environmental officer Martia and her family find themselves trapped under the ice in a crashed cable car. Battling their wounds, the cold, and inner demons, they soon learn that, just as bad as they want out, something wants in.",
-      "popularity": 3.4293,
-      "poster_path": "/uevDoRZNE6mcJnIPCj9xfDUaB8.jpg",
+      "original_title": "How the Grinch Stole Christmas",
+      "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "popularity": 42.8531,
+      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
       "production_companies": [
         {
-          "id": 127819,
-          "logo_path": "/r9jLblztdKO9A1xWNjVNb6ZT0HY.png",
-          "name": "Neopol Film",
-          "origin_country": "DE"
+          "id": 33,
+          "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
+          "name": "Universal Pictures",
+          "origin_country": "US"
         },
         {
-          "id": 290125,
-          "logo_path": "/e24UDpMgBACRGkN7X0aRyujGN8A.png",
-          "name": "Reinvent Yellow",
-          "origin_country": "DK"
+          "id": 23,
+          "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
+          "name": "Imagine Entertainment",
+          "origin_country": "US"
+        },
+        {
+          "id": 142395,
+          "logo_path": null,
+          "name": "LUNI Productions",
+          "origin_country": "DE"
         }
       ],
       "production_countries": [
         {
-          "iso_3166_1": "DE",
-          "name": "Germany"
+          "iso_3166_1": "US",
+          "name": "United States"
         },
         {
-          "iso_3166_1": "DK",
-          "name": "Denmark"
+          "iso_3166_1": "DE",
+          "name": "Germany"
         }
       ],
-      "release_date": "2026-08-28",
-      "revenue": 0,
-      "runtime": 82,
+      "release_date": "2000-11-17",
+      "revenue": 345800000,
+      "runtime": 105,
       "softcore": false,
       "spoken_languages": [
         {
@@ -336,11 +640,11 @@
         }
       ],
       "status": "Released",
-      "tagline": "Surviving the disaster was only the beginning.",
-      "title": "Frostbite",
+      "tagline": "You better watch out!",
+      "title": "How the Grinch Stole Christmas",
       "video": false,
-      "vote_average": 5.523,
-      "vote_count": 22,
+      "vote_average": 6.789,
+      "vote_count": 8781,
       "media_type": "movie"
     },
     {
@@ -376,7 +680,7 @@
       "original_language": "fr",
       "original_title": "Les Blagues de Toto 2 - Classe verte",
       "overview": "This field trip seemed to be a good idea... Five days away from school, away from parents, in an organic farm, in order to enjoy the fresh air and initiate to ecology... But, in fact, everyone was a bit worried. Toto's parents, leaving their son for the first time ; Toto's teacher, at the idea of watching after him 24 hours a day ; and Toto himself, without the possibility of driving his parents nuts, without the neighbour's cat to torment, far away from the schoolyard... he was afraid to feel like time was dragging.",
-      "popularity": 0.62,
+      "popularity": 0.65,
       "poster_path": "/f61DkUw6NlTxGJc5mWNKQlQMnJH.jpg",
       "production_companies": [
         {
@@ -467,226 +771,6 @@
     },
     {
       "adult": false,
-      "backdrop_path": "/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
-      "belongs_to_collection": null,
-      "budget": 0,
-      "genres": [
-        {
-          "id": 28,
-          "name": "Action"
-        },
-        {
-          "id": 35,
-          "name": "Comedy"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/81907559",
-      "id": 1625106,
-      "imdb_id": "tt39396318",
-      "origin_country": [
-        "SE"
-      ],
-      "original_language": "sv",
-      "original_title": "Permafrost",
-      "overview": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "popularity": 13.1703,
-      "poster_path": "/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
-      "production_companies": [
-        {
-          "id": 4510,
-          "logo_path": "/j9dMjGc4GHwSL0fx1iEtxz05qrV.png",
-          "name": "Jarowskij",
-          "origin_country": "SE"
-        },
-        {
-          "id": 5746,
-          "logo_path": "/sWgSj9muRStENKBoIoaDK6OZmDu.png",
-          "name": "Yellow Bird",
-          "origin_country": "SE"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "SE",
-          "name": "Sweden"
-        }
-      ],
-      "release_date": "2026-12-10",
-      "revenue": 0,
-      "runtime": 105,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "Swedish",
-          "iso_639_1": "sv",
-          "name": "Svenska"
-        }
-      ],
-      "status": "Released",
-      "tagline": "",
-      "title": "Permafrost",
-      "video": false,
-      "vote_average": 6.156,
-      "vote_count": 77,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/fpyQrDSpnYeF4LnobRwT7sVxJNt.jpg",
-      "belongs_to_collection": null,
-      "budget": 6000000,
-      "genres": [
-        {
-          "id": 35,
-          "name": "Comedy"
-        }
-      ],
-      "homepage": "",
-      "id": 960543,
-      "imdb_id": "tt14495660",
-      "origin_country": [
-        "FR"
-      ],
-      "original_language": "fr",
-      "original_title": "Sexygénaires",
-      "overview": "At sixty years old, two friends in financial difficulties are going to take advantage of their image in the fashion and advertising world. One is still beautiful, the other never was. But beyond the game of appearances, what does it really mean to be of retirement age today?",
-      "popularity": 0.8585,
-      "poster_path": "/31dkjJJty4gVA2t5LKi2WBd9x15.jpg",
-      "production_companies": [
-        {
-          "id": 49755,
-          "logo_path": "/iom7Z8e1dzoTfCvwq8F4bJvbeIJ.png",
-          "name": "Apollo Films",
-          "origin_country": "FR"
-        },
-        {
-          "id": 49068,
-          "logo_path": "/lUOm8EWshgVxtNWvZcl3qll7jtC.png",
-          "name": "24 25 Films",
-          "origin_country": "FR"
-        },
-        {
-          "id": 15433,
-          "logo_path": "/9nnaDAbuHwbikxAV1t1BC2Z60GC.png",
-          "name": "Orange Studio",
-          "origin_country": "FR"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "FR",
-          "name": "France"
-        },
-        {
-          "iso_3166_1": "US",
-          "name": "United States"
-        }
-      ],
-      "release_date": "2023-06-14",
-      "revenue": 0,
-      "runtime": 80,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "French",
-          "iso_639_1": "fr",
-          "name": "français"
-        }
-      ],
-      "status": "Released",
-      "tagline": "",
-      "title": "Sweet Sixty",
-      "video": false,
-      "vote_average": 5.167,
-      "vote_count": 45,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "belongs_to_collection": {
-        "id": 1738568,
-        "name": "How the Grinch Stole Christmas Collection",
-        "poster_path": "/hxfQjxIkDUtIoY3Qlt1yEpflSMM.jpg",
-        "backdrop_path": null
-      },
-      "budget": 123000000,
-      "genres": [
-        {
-          "id": 10751,
-          "name": "Family"
-        },
-        {
-          "id": 35,
-          "name": "Comedy"
-        },
-        {
-          "id": 14,
-          "name": "Fantasy"
-        }
-      ],
-      "homepage": "https://www.universalpicturesathome.com/movies/dr-seuss-how-the-grinch-stole-christmas",
-      "id": 8871,
-      "imdb_id": "tt0170016",
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_title": "How the Grinch Stole Christmas",
-      "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-      "popularity": 47.5588,
-      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
-      "production_companies": [
-        {
-          "id": 33,
-          "logo_path": "/8lvHyhjr8oUKOOy2dKXoALWKdp0.png",
-          "name": "Universal Pictures",
-          "origin_country": "US"
-        },
-        {
-          "id": 23,
-          "logo_path": "/bJOFo2ufq7iFC1F4qZm8aLxF5aS.png",
-          "name": "Imagine Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 142395,
-          "logo_path": null,
-          "name": "LUNI Productions",
-          "origin_country": "DE"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States"
-        },
-        {
-          "iso_3166_1": "DE",
-          "name": "Germany"
-        }
-      ],
-      "release_date": "2000-11-17",
-      "revenue": 345800000,
-      "runtime": 105,
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Released",
-      "tagline": "You better watch out!",
-      "title": "How the Grinch Stole Christmas",
-      "video": false,
-      "vote_average": 6.788,
-      "vote_count": 8775,
-      "media_type": "movie"
-    },
-    {
-      "adult": false,
       "backdrop_path": "/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg",
       "belongs_to_collection": {
         "id": 726871,
@@ -714,7 +798,7 @@
       "original_language": "en",
       "original_title": "Dune: Part Two",
       "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "popularity": 137.59,
+      "popularity": 147.505,
       "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
       "production_companies": [
         {
@@ -745,8 +829,8 @@
       "tagline": "Long live the fighters.",
       "title": "Dune: Part Two",
       "video": false,
-      "vote_average": 8.147,
-      "vote_count": 9535,
+      "vote_average": 8.146,
+      "vote_count": 9553,
       "media_type": "movie"
     }
   ],
@@ -824,7 +908,7 @@
       "original_language": "fr",
       "original_name": "La Cage",
       "overview": "Dreaming of going pro, a young fighter struggles to be seen until an unexpected face-off lands him a shot at the big time — and a ruthless rivalry.",
-      "popularity": 28.3038,
+      "popularity": 26.5094,
       "poster_path": "/4qoqqvKbugSYYE2rfpOmLb0I5kP.jpg",
       "production_companies": [
         {
@@ -875,6 +959,482 @@
       "type": "Scripted",
       "vote_average": 6.588,
       "vote_count": 119,
+      "media_type": "tv"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/xkKIruOg4NoADdPjJJrvfiJHRdZ.jpg",
+      "created_by": [
+        {
+          "id": 47915,
+          "credit_id": "5bab1661c3a3683ab5019ef5",
+          "name": "Darren Star",
+          "original_name": "Darren Star",
+          "gender": 2,
+          "profile_path": "/lh6yexxHGKpLViBUBCWvBzP8kIq.jpg"
+        }
+      ],
+      "episode_run_time": [],
+      "first_air_date": "2020-10-02",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 35,
+          "name": "Comedy"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/81037371",
+      "id": 82596,
+      "in_production": false,
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "last_air_date": "2026-12-24",
+      "last_episode_to_air": {
+        "id": 7731180,
+        "name": "FIN",
+        "overview": "A fateful night threatens to unravel the life Emily's built in Paris, forcing her to confront where — and with whom — she truly belongs.",
+        "vote_average": 7.0,
+        "vote_count": 3,
+        "air_date": "2026-12-24",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "production_code": null,
+        "runtime": 47,
+        "season_number": 6,
+        "show_id": 82596,
+        "still_path": "/ew2CGJuKbfmCf8Qw034B8Vcoj9v.jpg"
+      },
+      "name": "Emily in Paris",
+      "next_episode_to_air": null,
+      "networks": [
+        {
+          "id": 213,
+          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+          "name": "Netflix",
+          "origin_country": ""
+        }
+      ],
+      "number_of_episodes": 60,
+      "number_of_seasons": 6,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "Emily in Paris",
+      "overview": "New passions. New fashions. New Emily? A plucky American marketing whiz spreads her wings in life and love after landing her dream job in Paris.",
+      "popularity": 205.8251,
+      "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+      "production_companies": [
+        {
+          "id": 6329,
+          "logo_path": "/4lZJiVHPClma8YB9hXodraFXSwi.png",
+          "name": "MTV Entertainment Studios",
+          "origin_country": "US"
+        },
+        {
+          "id": 24021,
+          "logo_path": "/urq2p5ColCf657b5nOmBpBOrjyv.png",
+          "name": "Jax Media",
+          "origin_country": "US"
+        },
+        {
+          "id": 1694,
+          "logo_path": "/dJESuIVB93e8wLXqOKhuKone27S.png",
+          "name": "Darren Star Productions",
+          "origin_country": "US"
+        },
+        {
+          "id": 270146,
+          "logo_path": "/4r6rIxegOrrVeJwqRxpzNrCRQMD.png",
+          "name": "Paramount Television Studios",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "seasons": [
+        {
+          "air_date": "2020-10-02",
+          "episode_count": 10,
+          "id": 121621,
+          "name": "Season 1",
+          "overview": "After landing her dream job in Paris, Chicago marketing exec Emily Cooper embraces her adventurous new life while juggling work, friends and romance.",
+          "poster_path": "/kwMqIYOC4U9eK4NZnmmyD8pDEOi.jpg",
+          "season_number": 1,
+          "vote_average": 6.8
+        },
+        {
+          "air_date": "2021-12-22",
+          "episode_count": 10,
+          "id": 213011,
+          "name": "Season 2",
+          "overview": "More fun. More fashion. More faux pas. As Emily finds her footing in Paris, the fallout from a night of passion could send her stumbling into trouble.",
+          "poster_path": "/Ak59Y9bzykmV0wAiwKsqrbORDBo.jpg",
+          "season_number": 2,
+          "vote_average": 6.7
+        },
+        {
+          "air_date": "2022-12-21",
+          "episode_count": 10,
+          "id": 309705,
+          "name": "Season 3",
+          "overview": "A year after moving to Paris for her dream job, Emily arrives at a career and romantic crossroads that will force her to decide where her future lies.",
+          "poster_path": "/qYGIf2QAhSIa5Xbf72QvLtte2e8.jpg",
+          "season_number": 3,
+          "vote_average": 6.7
+        },
+        {
+          "air_date": "2024-08-15",
+          "episode_count": 10,
+          "id": 345668,
+          "name": "Season 4",
+          "overview": "Emily’s life in Paris may have beaucoup drama, but she’s ready to make bold choices to get everything she wants from the city — and man — of her dreams.",
+          "poster_path": "/bm6aoI1WpOH9MnVtvXSQbMvBq61.jpg",
+          "season_number": 4,
+          "vote_average": 7.2
+        },
+        {
+          "air_date": "2025-12-18",
+          "episode_count": 10,
+          "id": 455511,
+          "name": "Season 5",
+          "overview": "Now the head of Agence Grateau Rome, Emily faces professional and romantic challenges as she adapts to life in a new city.",
+          "poster_path": "/vvzl10OynoiHWWL1MZVQs9pRWMD.jpg",
+          "season_number": 5,
+          "vote_average": 7.3
+        },
+        {
+          "air_date": "2026-12-24",
+          "episode_count": 10,
+          "id": 493251,
+          "name": "Season 6",
+          "overview": "",
+          "poster_path": "/wPfMtuCyACsDMMSw4YACpmVWhC0.jpg",
+          "season_number": 6,
+          "vote_average": 7.1
+        }
+      ],
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        },
+        {
+          "english_name": "French",
+          "iso_639_1": "fr",
+          "name": "français"
+        }
+      ],
+      "status": "Ended",
+      "tagline": "The best journeys take unexpected turns.",
+      "type": "Scripted",
+      "vote_average": 7.516,
+      "vote_count": 1648,
+      "media_type": "tv"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
+      "created_by": [
+        {
+          "id": 2347147,
+          "credit_id": "6088c7ca2da8460057c88d59",
+          "name": "John Griffin",
+          "original_name": "John Griffin",
+          "gender": 2,
+          "profile_path": "/lAIA3ECbx2ZtMUiOyqTbWNvKTdO.jpg"
+        }
+      ],
+      "episode_run_time": [],
+      "first_air_date": "2022-02-20",
+      "genres": [
+        {
+          "id": 9648,
+          "name": "Mystery"
+        },
+        {
+          "id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 10765,
+          "name": "Sci-Fi & Fantasy"
+        }
+      ],
+      "homepage": "https://www.mgmplus.com/series/from",
+      "id": 124364,
+      "in_production": true,
+      "languages": [
+        "en"
+      ],
+      "last_air_date": "2026-06-28",
+      "last_episode_to_air": {
+        "id": 6885601,
+        "name": "If a Tree Falls in the Forest…",
+        "overview": "Boyd’s quest to lead the residents home reaches a terrifying crossroads, and nothing will ever be the same again.",
+        "vote_average": 5.7,
+        "vote_count": 65,
+        "air_date": "2026-06-28",
+        "episode_number": 10,
+        "episode_type": "finale",
+        "production_code": null,
+        "runtime": 49,
+        "season_number": 4,
+        "show_id": 124364,
+        "still_path": "/vAOBJDpAKJyEzAj4lhfERVRKzfP.jpg"
+      },
+      "name": "FROM",
+      "next_episode_to_air": null,
+      "networks": [
+        {
+          "id": 922,
+          "logo_path": "/9aH86hGHVQfvhAqrDRv1EINoxua.png",
+          "name": "Epix",
+          "origin_country": "US"
+        },
+        {
+          "id": 6219,
+          "logo_path": "/89TXvQzvoKvyqD9EEogohzMJ8D6.png",
+          "name": "MGM+",
+          "origin_country": "US"
+        }
+      ],
+      "number_of_episodes": 40,
+      "number_of_seasons": 5,
+      "origin_country": [
+        "US"
+      ],
+      "original_language": "en",
+      "original_name": "FROM",
+      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
+      "popularity": 215.3722,
+      "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
+      "production_companies": [
+        {
+          "id": 106544,
+          "logo_path": "/psd84iF7PTGrKf4yFOStKj8JbAh.png",
+          "name": "AGBO",
+          "origin_country": "US"
+        },
+        {
+          "id": 51593,
+          "logo_path": "/qkmCZvtCAbNmRto9RdOd2mRm1IB.png",
+          "name": "Midnight Radio",
+          "origin_country": "US"
+        },
+        {
+          "id": 6805,
+          "logo_path": "/4774MDXAu1vsapNyTv1LK3S5Ww1.png",
+          "name": "Epix",
+          "origin_country": "US"
+        },
+        {
+          "id": 2230,
+          "logo_path": "/igOjospzsKQIbpuFCGhoN5F9icS.png",
+          "name": "MGM Television",
+          "origin_country": "US"
+        },
+        {
+          "id": 190164,
+          "logo_path": "/1ZjUvqLGbp5vUcY235LAvQyI6N3.png",
+          "name": "MGM+ Studios",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "US",
+          "name": "United States"
+        }
+      ],
+      "seasons": [
+        {
+          "air_date": "2022-02-20",
+          "episode_count": 10,
+          "id": 192632,
+          "name": "Season 1",
+          "overview": "Disoriented travelers find themselves trapped in a mysterious town with no exit, where malevolent forces toy with their minds and hunt them by night.",
+          "poster_path": "/ps46NdLlH70ptDD8ailTL8TCZU3.jpg",
+          "season_number": 1,
+          "vote_average": 6.9
+        },
+        {
+          "air_date": "2023-04-23",
+          "episode_count": 10,
+          "id": 323757,
+          "name": "Season 2",
+          "overview": "Hidden truths about the nature and terrifying origins of the town begin to emerge, even as life for its residents is plunged into chaos by the arrival of mysterious newcomers.",
+          "poster_path": "/cJmfLHnF95XkoIr9as2bBK5cPeK.jpg",
+          "season_number": 2,
+          "vote_average": 6.5
+        },
+        {
+          "air_date": "2024-09-22",
+          "episode_count": 10,
+          "id": 391491,
+          "name": "Season 3",
+          "overview": "The weather grows colder, food is scarce, and every day is more difficult than the last. Will the fight for survival force the residents of town to sacrifice the very humanity that sets them apart from the monsters they fear?",
+          "poster_path": "/sj64QEEb6JM1CdCfXHaIbA3WPx8.jpg",
+          "season_number": 3,
+          "vote_average": 6.4
+        },
+        {
+          "air_date": "2026-04-19",
+          "episode_count": 10,
+          "id": 430163,
+          "name": "Season 4",
+          "overview": "The closer the town residents get to the answers they seek, the more terrifying their search becomes. Who is the Man in Yellow, and what does he want? Will Jade and Tabitha’s revelation be the key to finally going home? How much longer can Boyd hold the town together, even as his body and mind are falling apart? And what role will the town’s most recent arrival play in the events to come? Season Four will open doors that some in town will end up wishing had remained closed.",
+          "poster_path": "/ltlz5IHLpaXQStXGmMbehfnIskZ.jpg",
+          "season_number": 4,
+          "vote_average": 6.1
+        },
+        {
+          "air_date": null,
+          "episode_count": 0,
+          "id": 566211,
+          "name": "Season 5",
+          "overview": "",
+          "poster_path": null,
+          "season_number": 5,
+          "vote_average": 0.0
+        }
+      ],
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Returning Series",
+      "tagline": "Every road leads here. No road leads out.",
+      "type": "Scripted",
+      "vote_average": 8.479,
+      "vote_count": 4590,
+      "media_type": "tv"
+    },
+    {
+      "adult": false,
+      "backdrop_path": "/yazecNX2Zav5b6HopTpdJQUKc3x.jpg",
+      "created_by": [
+        {
+          "id": 1255442,
+          "credit_id": "6b0ca1134fa57c41ebb0b7d5",
+          "name": "Ece Yörenç",
+          "original_name": "Ece Yörenç",
+          "gender": 1,
+          "profile_path": "/nMfYm1FJmhEJPNB36FsG9mj0Iqi.jpg"
+        }
+      ],
+      "episode_run_time": [],
+      "first_air_date": "2026-12-17",
+      "genres": [
+        {
+          "id": 18,
+          "name": "Drama"
+        },
+        {
+          "id": 9648,
+          "name": "Mystery"
+        },
+        {
+          "id": 80,
+          "name": "Crime"
+        }
+      ],
+      "homepage": "https://www.netflix.com/title/82061810",
+      "id": 320759,
+      "in_production": true,
+      "languages": [
+        "tr"
+      ],
+      "last_air_date": "2026-12-17",
+      "last_episode_to_air": {
+        "id": 8218423,
+        "name": "Episode 8",
+        "overview": "When the secret behind the Açık Hedef podcast comes out, the stakes turn deadly. As Orhan pieces together the day of the murder, the truth cuts deep.",
+        "vote_average": 7.0,
+        "vote_count": 1,
+        "air_date": "2026-12-17",
+        "episode_number": 8,
+        "episode_type": "finale",
+        "production_code": null,
+        "runtime": 52,
+        "season_number": 1,
+        "show_id": 320759,
+        "still_path": "/zloTo7LqBdiV5QBZsBOoEHJT43N.jpg"
+      },
+      "name": "Hide and See!",
+      "next_episode_to_air": null,
+      "networks": [
+        {
+          "id": 213,
+          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
+          "name": "Netflix",
+          "origin_country": ""
+        }
+      ],
+      "number_of_episodes": 8,
+      "number_of_seasons": 1,
+      "origin_country": [
+        "TR"
+      ],
+      "original_language": "tr",
+      "original_name": "Sonra Gözler Görür",
+      "overview": "When a murder lands on a fearless journalist's desk, a sleepy small town's tangled bonds and buried secrets come undone, one devastating truth at a time.",
+      "popularity": 19.1009,
+      "poster_path": "/kQmmzBBszF1RnPETHHrHbirnLqn.jpg",
+      "production_companies": [
+        {
+          "id": 43853,
+          "logo_path": "/pAQVKxBUMbbeasH41x874EjtsSA.png",
+          "name": "Ay Yapım",
+          "origin_country": "TR"
+        }
+      ],
+      "production_countries": [
+        {
+          "iso_3166_1": "TR",
+          "name": "Turkey"
+        }
+      ],
+      "seasons": [
+        {
+          "air_date": "2026-12-17",
+          "episode_count": 8,
+          "id": 513010,
+          "name": "Limited Series",
+          "overview": "",
+          "poster_path": "/y9VAzBpeE8cQDSkANkDaMwP5fc8.jpg",
+          "season_number": 1,
+          "vote_average": 6.9
+        }
+      ],
+      "softcore": false,
+      "spoken_languages": [
+        {
+          "english_name": "Turkish",
+          "iso_639_1": "tr",
+          "name": "Türkçe"
+        }
+      ],
+      "status": "Returning Series",
+      "tagline": "",
+      "type": "Miniseries",
+      "vote_average": 6.3,
+      "vote_count": 9,
       "media_type": "tv"
     },
     {
@@ -952,7 +1512,7 @@
       "original_language": "en",
       "original_name": "The Murder of JonBenét Ramsey",
       "overview": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-      "popularity": 16.4512,
+      "popularity": 14.2813,
       "poster_path": "/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
       "production_companies": [
         {
@@ -1068,7 +1628,7 @@
       "original_language": "pt",
       "original_name": "Rauls",
       "overview": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
-      "popularity": 32.6712,
+      "popularity": 31.1501,
       "poster_path": "/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
       "production_companies": [
         {
@@ -1129,550 +1689,8 @@
       "status": "Returning Series",
       "tagline": "",
       "type": "Scripted",
-      "vote_average": 7.3,
-      "vote_count": 28,
-      "media_type": "tv"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "created_by": [
-        {
-          "id": 30076,
-          "credit_id": "691ad720e2f3f3d2565dfe09",
-          "name": "Jed Mercurio",
-          "original_name": "Jed Mercurio",
-          "gender": 2,
-          "profile_path": "/odQB8KQxGw59NSkJYIy96B9vzUj.jpg"
-        }
-      ],
-      "episode_run_time": [],
-      "first_air_date": "2026-12-01",
-      "genres": [
-        {
-          "id": 10768,
-          "name": "War & Politics"
-        },
-        {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 80,
-          "name": "Crime"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/81696435",
-      "id": 294607,
-      "in_production": true,
-      "languages": [
-        "en"
-      ],
-      "last_air_date": "2026-12-01",
-      "last_episode_to_air": {
-        "id": 8071281,
-        "name": "Bigger than Countries",
-        "overview": "With the USS Kansas under attack from all sides, Decker, Preston and the crew face a fight for survival as Trinity fails to distinguish peace from war.",
-        "vote_average": 4.425,
-        "vote_count": 20,
-        "air_date": "2026-12-01",
-        "episode_number": 7,
-        "episode_type": "finale",
-        "production_code": "1PGW08",
-        "runtime": 37,
-        "season_number": 1,
-        "show_id": 294607,
-        "still_path": "/8Pa7PJJS2QKHA6JBIGOMWS9naWj.jpg"
-      },
-      "name": "Trinity",
-      "next_episode_to_air": null,
-      "networks": [
-        {
-          "id": 213,
-          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
-          "name": "Netflix",
-          "origin_country": ""
-        }
-      ],
-      "number_of_episodes": 7,
-      "number_of_seasons": 1,
-      "origin_country": [
-        "GB",
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "Trinity",
-      "overview": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "popularity": 28.5199,
-      "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-      "production_companies": [
-        {
-          "id": 156043,
-          "logo_path": "/gmczALQYsuMvX5njShnkxrLQtZM.png",
-          "name": "HTM Television",
-          "origin_country": "GB"
-        },
-        {
-          "id": 236166,
-          "logo_path": "/8rFlu5iytnjsciYXZDw90ktllCI.png",
-          "name": "20th Television",
-          "origin_country": "US"
-        },
-        {
-          "id": 229492,
-          "logo_path": "/nXcU4llMMDdiZb3u5p7b3KKwi1p.png",
-          "name": "Busy B Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 164574,
-          "logo_path": null,
-          "name": "Little Mountain Films",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States"
-        },
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
-        }
-      ],
-      "seasons": [
-        {
-          "air_date": "2026-12-01",
-          "episode_count": 7,
-          "id": 462470,
-          "name": "Season 1",
-          "overview": "As geopolitical tensions escalate toward crisis, a heroic female Naval Officer becomes entangled with the outwardly charismatic and enigmatic Secretary of Defense, only to uncover that he may be at the center of a dangerous conspiracy.",
-          "poster_path": "/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-          "season_number": 1,
-          "vote_average": 5.0
-        }
-      ],
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Returning Series",
-      "tagline": "",
-      "type": "Scripted",
-      "vote_average": 5.995,
-      "vote_count": 93,
-      "media_type": "tv"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/m7eiSGHFzr584zFmetGqkqaU6BN.jpg",
-      "created_by": [
-        {
-          "id": 2347147,
-          "credit_id": "6088c7ca2da8460057c88d59",
-          "name": "John Griffin",
-          "original_name": "John Griffin",
-          "gender": 2,
-          "profile_path": "/lAIA3ECbx2ZtMUiOyqTbWNvKTdO.jpg"
-        }
-      ],
-      "episode_run_time": [],
-      "first_air_date": "2022-02-20",
-      "genres": [
-        {
-          "id": 9648,
-          "name": "Mystery"
-        },
-        {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 10765,
-          "name": "Sci-Fi & Fantasy"
-        }
-      ],
-      "homepage": "https://www.mgmplus.com/series/from",
-      "id": 124364,
-      "in_production": true,
-      "languages": [
-        "en"
-      ],
-      "last_air_date": "2026-06-28",
-      "last_episode_to_air": {
-        "id": 6885601,
-        "name": "If a Tree Falls in the Forest…",
-        "overview": "Boyd’s quest to lead the residents home reaches a terrifying crossroads, and nothing will ever be the same again.",
-        "vote_average": 5.7,
-        "vote_count": 65,
-        "air_date": "2026-06-28",
-        "episode_number": 10,
-        "episode_type": "finale",
-        "production_code": null,
-        "runtime": 49,
-        "season_number": 4,
-        "show_id": 124364,
-        "still_path": "/vAOBJDpAKJyEzAj4lhfERVRKzfP.jpg"
-      },
-      "name": "FROM",
-      "next_episode_to_air": null,
-      "networks": [
-        {
-          "id": 922,
-          "logo_path": "/9aH86hGHVQfvhAqrDRv1EINoxua.png",
-          "name": "Epix",
-          "origin_country": "US"
-        },
-        {
-          "id": 6219,
-          "logo_path": "/89TXvQzvoKvyqD9EEogohzMJ8D6.png",
-          "name": "MGM+",
-          "origin_country": "US"
-        }
-      ],
-      "number_of_episodes": 40,
-      "number_of_seasons": 5,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "FROM",
-      "overview": "Unravel the mystery of a nightmarish town in middle America that traps all those who enter. As the unwilling residents fight to keep a sense of normalcy and search for a way out, they must also survive the threats of the surrounding forest – including the terrifying creatures that come out when the sun goes down.",
-      "popularity": 201.5407,
-      "poster_path": "/pRtJagIxpfODzzb0T0NAvZSzErC.jpg",
-      "production_companies": [
-        {
-          "id": 106544,
-          "logo_path": "/psd84iF7PTGrKf4yFOStKj8JbAh.png",
-          "name": "AGBO",
-          "origin_country": "US"
-        },
-        {
-          "id": 51593,
-          "logo_path": "/qkmCZvtCAbNmRto9RdOd2mRm1IB.png",
-          "name": "Midnight Radio",
-          "origin_country": "US"
-        },
-        {
-          "id": 6805,
-          "logo_path": "/4774MDXAu1vsapNyTv1LK3S5Ww1.png",
-          "name": "Epix",
-          "origin_country": "US"
-        },
-        {
-          "id": 2230,
-          "logo_path": "/igOjospzsKQIbpuFCGhoN5F9icS.png",
-          "name": "MGM Television",
-          "origin_country": "US"
-        },
-        {
-          "id": 190164,
-          "logo_path": "/1ZjUvqLGbp5vUcY235LAvQyI6N3.png",
-          "name": "MGM+ Studios",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States"
-        }
-      ],
-      "seasons": [
-        {
-          "air_date": "2022-02-20",
-          "episode_count": 10,
-          "id": 192632,
-          "name": "Season 1",
-          "overview": "Disoriented travelers find themselves trapped in a mysterious town with no exit, where malevolent forces toy with their minds and hunt them by night.",
-          "poster_path": "/ps46NdLlH70ptDD8ailTL8TCZU3.jpg",
-          "season_number": 1,
-          "vote_average": 6.9
-        },
-        {
-          "air_date": "2023-04-23",
-          "episode_count": 10,
-          "id": 323757,
-          "name": "Season 2",
-          "overview": "Hidden truths about the nature and terrifying origins of the town begin to emerge, even as life for its residents is plunged into chaos by the arrival of mysterious newcomers.",
-          "poster_path": "/cJmfLHnF95XkoIr9as2bBK5cPeK.jpg",
-          "season_number": 2,
-          "vote_average": 6.5
-        },
-        {
-          "air_date": "2024-09-22",
-          "episode_count": 10,
-          "id": 391491,
-          "name": "Season 3",
-          "overview": "The weather grows colder, food is scarce, and every day is more difficult than the last. Will the fight for survival force the residents of town to sacrifice the very humanity that sets them apart from the monsters they fear?",
-          "poster_path": "/sj64QEEb6JM1CdCfXHaIbA3WPx8.jpg",
-          "season_number": 3,
-          "vote_average": 6.4
-        },
-        {
-          "air_date": "2026-04-19",
-          "episode_count": 10,
-          "id": 430163,
-          "name": "Season 4",
-          "overview": "The closer the town residents get to the answers they seek, the more terrifying their search becomes. Who is the Man in Yellow, and what does he want? Will Jade and Tabitha’s revelation be the key to finally going home? How much longer can Boyd hold the town together, even as his body and mind are falling apart? And what role will the town’s most recent arrival play in the events to come? Season Four will open doors that some in town will end up wishing had remained closed.",
-          "poster_path": "/ltlz5IHLpaXQStXGmMbehfnIskZ.jpg",
-          "season_number": 4,
-          "vote_average": 6.1
-        },
-        {
-          "air_date": null,
-          "episode_count": 0,
-          "id": 566211,
-          "name": "Season 5",
-          "overview": "",
-          "poster_path": null,
-          "season_number": 5,
-          "vote_average": 0.0
-        }
-      ],
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Returning Series",
-      "tagline": "Every road leads here. No road leads out.",
-      "type": "Scripted",
-      "vote_average": 8.482,
-      "vote_count": 4584,
-      "media_type": "tv"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
-      "created_by": [],
-      "episode_run_time": [],
-      "first_air_date": "2026-12-03",
-      "genres": [
-        {
-          "id": 18,
-          "name": "Drama"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/81737965",
-      "id": 288672,
-      "in_production": false,
-      "languages": [
-        "en"
-      ],
-      "last_air_date": "2026-12-03",
-      "last_episode_to_air": {
-        "id": 7810615,
-        "name": "Episode 6",
-        "overview": "The Bennets disagree about welcoming the bride home. As Darcy and Bingley return to Longbourn, will any of the sisters get their happily ever after?",
-        "vote_average": 3.1,
-        "vote_count": 7,
-        "air_date": "2026-12-03",
-        "episode_number": 6,
-        "episode_type": "finale",
-        "production_code": "",
-        "runtime": 56,
-        "season_number": 1,
-        "show_id": 288672,
-        "still_path": "/dM77UVlBDW6WiL7RVGlNaOG921r.jpg"
-      },
-      "name": "Pride and Prejudice",
-      "next_episode_to_air": null,
-      "networks": [
-        {
-          "id": 213,
-          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
-          "name": "Netflix",
-          "origin_country": ""
-        }
-      ],
-      "number_of_episodes": 6,
-      "number_of_seasons": 1,
-      "origin_country": [
-        "GB"
-      ],
-      "original_language": "en",
-      "original_name": "Pride and Prejudice",
-      "overview": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
-      "popularity": 22.4791,
-      "poster_path": "/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
-      "production_companies": [
-        {
-          "id": 72850,
-          "logo_path": "/yxpBlnD0yfROQ8uwzSu3kWm2fl5.png",
-          "name": "Lookout Point",
-          "origin_country": "GB"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "GB",
-          "name": "United Kingdom"
-        }
-      ],
-      "seasons": [
-        {
-          "air_date": "2026-12-03",
-          "episode_count": 6,
-          "id": 450853,
-          "name": "Limited Series",
-          "overview": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
-          "poster_path": "/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-          "season_number": 1,
-          "vote_average": 3.7
-        }
-      ],
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Ended",
-      "tagline": "",
-      "type": "Miniseries",
-      "vote_average": 6.4,
-      "vote_count": 62,
-      "media_type": "tv"
-    },
-    {
-      "adult": false,
-      "backdrop_path": "/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "created_by": [
-        {
-          "id": 1100726,
-          "credit_id": "6889863cdf2f95228dd022db",
-          "name": "Rebecca Perry Cutter",
-          "original_name": "Rebecca Perry Cutter",
-          "gender": 1,
-          "profile_path": "/eMQtY3GrmWthnLTP3lolkz75nd6.jpg"
-        }
-      ],
-      "episode_run_time": [],
-      "first_air_date": "2025-07-21",
-      "genres": [
-        {
-          "id": 18,
-          "name": "Drama"
-        },
-        {
-          "id": 9648,
-          "name": "Mystery"
-        }
-      ],
-      "homepage": "https://www.netflix.com/title/82013700",
-      "id": 244447,
-      "in_production": true,
-      "languages": [
-        "en"
-      ],
-      "last_air_date": "2026-11-26",
-      "last_episode_to_air": {
-        "id": 7463751,
-        "name": "Good Luck, Babe",
-        "overview": "Justice, betrayal and self-preservation collide as the police close in on their prime suspects and Margo and Sophie plot a high-stakes move.",
-        "vote_average": 7.0,
-        "vote_count": 2,
-        "air_date": "2026-11-26",
-        "episode_number": 8,
-        "episode_type": "finale",
-        "production_code": null,
-        "runtime": 53,
-        "season_number": 2,
-        "show_id": 244447,
-        "still_path": "/4pIc9J1Pa8O0q60hsgOkP0EBPON.jpg"
-      },
-      "name": "The Hunting Wives",
-      "next_episode_to_air": null,
-      "networks": [
-        {
-          "id": 213,
-          "logo_path": "/wwemzKWzjKYJFfCeiB57q3r4Bcm.png",
-          "name": "Netflix",
-          "origin_country": ""
-        }
-      ],
-      "number_of_episodes": 16,
-      "number_of_seasons": 2,
-      "origin_country": [
-        "US"
-      ],
-      "original_language": "en",
-      "original_name": "The Hunting Wives",
-      "overview": "Sophie trades New England for East Texas and falls into a wealthy socialite's magnetic orbit — where a clique of housewives hide deadly secrets.",
-      "popularity": 42.5174,
-      "poster_path": "/iKL02GmejLCGBJr7XHU82vvqA1C.jpg",
-      "production_companies": [
-        {
-          "id": 787,
-          "logo_path": "/xx7T872JDo6NOdwq5IeG0cyD9jS.png",
-          "name": "3 Arts Entertainment",
-          "origin_country": "US"
-        },
-        {
-          "id": 28523,
-          "logo_path": "/zzULw9w7d50BHR8fE30PZT3zJ1D.png",
-          "name": "Lionsgate Television",
-          "origin_country": "US"
-        },
-        {
-          "id": 269548,
-          "logo_path": null,
-          "name": "Pleasingly Pulp",
-          "origin_country": "US"
-        }
-      ],
-      "production_countries": [
-        {
-          "iso_3166_1": "US",
-          "name": "United States"
-        }
-      ],
-      "seasons": [
-        {
-          "air_date": "2025-07-21",
-          "episode_count": 8,
-          "id": 375706,
-          "name": "Season 1",
-          "overview": "",
-          "poster_path": "/mtpM2eh6fgvYUwwmgFow1EHr0lX.jpg",
-          "season_number": 1,
-          "vote_average": 6.8
-        },
-        {
-          "air_date": "2026-11-26",
-          "episode_count": 8,
-          "id": 526876,
-          "name": "Season 2",
-          "overview": "",
-          "poster_path": "/5T7ux4YdyZPK3wLf2sBwoTlspek.jpg",
-          "season_number": 2,
-          "vote_average": 6.6
-        }
-      ],
-      "softcore": false,
-      "spoken_languages": [
-        {
-          "english_name": "English",
-          "iso_639_1": "en",
-          "name": "English"
-        }
-      ],
-      "status": "Returning Series",
-      "tagline": "Someone's going down.",
-      "type": "Scripted",
-      "vote_average": 6.908,
-      "vote_count": 141,
+      "vote_average": 7.547,
+      "vote_count": 32,
       "media_type": "tv"
     }
   ]
